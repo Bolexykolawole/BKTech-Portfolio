@@ -1,0 +1,457 @@
+/*=========================================
+        BKTECH PORTFOLIO
+        responsive.css
+==========================================*/
+
+/*=========================================
+        LARGE LAPTOPS
+==========================================*/
+
+@media (max-width: 1400px) {
+  section {
+    padding: 100px 6%;
+  }
+
+  .hero-container,
+  .about-container,
+  .skills-container,
+  .contact-container,
+  .footer-container {
+    max-width: 1150px;
+  }
+
+  .hero-text h1 {
+    font-size: 58px;
+  }
+
+  .image-box {
+    width: 420px;
+    height: 420px;
+  }
+}
+
+/*=========================================
+        LAPTOPS
+==========================================*/
+
+@media (max-width: 1200px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .hero-container {
+    gap: 50px;
+  }
+
+  .hero-text h1 {
+    font-size: 52px;
+  }
+
+  .hero-text h2 {
+    font-size: 28px;
+  }
+
+  .image-box {
+    width: 380px;
+    height: 380px;
+  }
+
+  .about-container {
+    grid-template-columns: 350px 1fr;
+
+    gap: 50px;
+  }
+
+  .skills-container {
+    gap: 50px;
+  }
+
+  .contact-container {
+    grid-template-columns: 320px 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+/*=========================================
+        TABLETS
+==========================================*/
+
+@media (max-width: 992px) {
+  section {
+    padding: 90px 6%;
+  }
+
+  /* Navigation */
+
+  .menu-btn {
+    display: block;
+
+    z-index: 1001;
+  }
+
+  .nav-links {
+    position: fixed;
+
+    right: -100%;
+
+    top: 80px;
+
+    width: 300px;
+
+    height: calc(100vh - 80px);
+
+    background: #101010;
+
+    flex-direction: column;
+
+    padding: 40px;
+
+    transition: 0.4s;
+
+    gap: 30px;
+
+    border-left: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  /* Hero */
+
+  .hero {
+    padding-top: 100px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .hero-text {
+    order: 2;
+  }
+
+  .hero-image {
+    order: 1;
+  }
+
+  .hero-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  /* About */
+
+  .about-container {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .about-image {
+    margin-bottom: 20px;
+  }
+
+  .personal-info {
+    grid-template-columns: 1fr 1fr;
+
+    text-align: left;
+  }
+
+  /* Skills */
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-content {
+    text-align: center;
+  }
+
+  /* Contact */
+
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .footer-logo p {
+    margin: auto;
+  }
+
+  .footer-social .social-icons {
+    justify-content: center;
+  }
+}
+
+/*=========================================
+        MOBILE DEVICES
+==========================================*/
+
+@media (max-width: 768px) {
+  section {
+    padding: 80px 5%;
+  }
+
+  .section-title h2 {
+    font-size: 36px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .hero-text h2 {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .image-box {
+    width: 320px;
+    height: 320px;
+  }
+
+  .about-content h3 {
+    font-size: 32px;
+  }
+
+  .about-content h4 {
+    font-size: 18px;
+  }
+
+  .personal-info {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 30px;
+  }
+
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timeline-icon {
+    left: -30px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .counter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-container {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+
+  .cta-content {
+    padding: 50px 25px;
+  }
+
+  .cta-content h2 {
+    font-size: 36px;
+  }
+
+  .contact-form {
+    padding: 30px;
+  }
+}
+
+/*=========================================
+        SMALL MOBILE
+==========================================*/
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 18px 20px;
+  }
+
+  .logo h2 {
+    font-size: 28px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .hero-text h2 {
+    font-size: 20px;
+  }
+
+  .image-box {
+    width: 260px;
+    height: 260px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+
+    margin: 8px 0;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .social-icons {
+    flex-wrap: wrap;
+  }
+
+  .counter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-logo h2 {
+    font-size: 32px;
+  }
+
+  .newsletter h2 {
+    font-size: 30px;
+  }
+
+  .newsletter p {
+    font-size: 15px;
+  }
+
+  .testimonial-card {
+    padding: 30px;
+  }
+
+  .contact-card {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .contact-card i {
+    margin-bottom: 10px;
+  }
+}
+
+/*=========================================
+        EXTRA SMALL DEVICES
+==========================================*/
+
+@media (max-width: 360px) {
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text h2 {
+    font-size: 18px;
+  }
+
+  .image-box {
+    width: 220px;
+    height: 220px;
+  }
+
+  .section-title h2 {
+    font-size: 28px;
+  }
+
+  .about-content h3 {
+    font-size: 28px;
+  }
+
+  .service-card {
+    padding: 30px 20px;
+  }
+
+  .portfolio-overlay h3 {
+    font-size: 22px;
+  }
+}
+
+/*=========================================
+        LANDSCAPE PHONES
+==========================================*/
+
+@media (max-height: 500px) {
+  .hero {
+    min-height: auto;
+
+    padding: 140px 0 80px;
+  }
+
+  .nav-links {
+    overflow-y: auto;
+  }
+}
+
+/*=========================================
+        4K MONITORS
+==========================================*/
+
+@media (min-width: 1800px) {
+  .hero-container,
+  .about-container,
+  .skills-container,
+  .contact-container,
+  .footer-container {
+    max-width: 1600px;
+  }
+
+  .hero-text h1 {
+    font-size: 82px;
+  }
+
+  .hero-text h2 {
+    font-size: 42px;
+  }
+
+  .section-title h2 {
+    font-size: 64px;
+  }
+
+  .image-box {
+    width: 520px;
+    height: 520px;
+  }
+}
